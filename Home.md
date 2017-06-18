@@ -1,5 +1,4 @@
-Welcome to the kaleido3d wiki!
+**"Code Once, Compile And Render Everywhere."**
 
-Looking for cross-api graphics library?
+**Kaleido3D** is suitable for `Graphics Intensive Applications`.
 
-Yeah, kaleido3d it is!
