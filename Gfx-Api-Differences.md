@@ -1,16 +1,27 @@
 
+# Differences between Vk, D3D & MTL
+
 | GFX Object\API | Vulkan | Direct3D12 | Metal |
 |:-:|:-:|:-:|:-:|
 |CommandBuffer|Secondary|Bundle|ParallelCommandEncoder|
-|PipelineState|Pipeline|PipelineState/PipelineLibrary|PipelineState|
+|PipelineState|Pipeline|PipelineState|PipelineState|
 |BindingLayout|PipelineLayout|RootSignature|-|
 |BindingGroup|DescriptorSet|DescriptorHeap|-|
 |RenderPass|RenderPass|-|RenderPassDesc|
 |SwapChain|SwapChain|SwapChain|MTLLayer|
 |RenderTarget|Framebuffer & ImageView|Resource & RTV|MTLLayer|
-|Barrier|MemoryBarrier|D3D12_RESOURCE_TRANSITION_BARRIER||
+|Barrier|MemoryBarrier|ResourceBarrier|textureBarrier|
 |Buffer|Buffer|Resource|MTLBuffer|
 |Texture|Image|Resource|MTLTexture|
 |BufferView|BufferView|DSV/UAV/SRV/RTV|-|
 |TextureView|ImageView|DSV/UAV/SRV/RTV|-|
 |MemoryAllocator|||MTLHeap|
+
+# Debug Utility
+
+| API | Vulkan | Direct3D12 | Metal |
+|:-:|:-:|:-:|:-:|
+|Object Name| DebugMarkerSetObjectName | | label |
+|Command| DebugMarkerInsert | SetName | insertDebugSignpost |
+|| DebugMarkerBegin || pushDebugGroup |
+|| DebugMarkerEnd || popDebugGroup |
