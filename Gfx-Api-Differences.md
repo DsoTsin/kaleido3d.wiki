@@ -22,6 +22,6 @@
 | API | Vulkan | Direct3D12 | Metal |
 |:-:|:-:|:-:|:-:|
 |Object Name| DebugMarkerSetObjectName | SetName | label |
-|Command| DebugMarkerInsert |  | insertDebugSignpost |
-|| DebugMarkerBegin || pushDebugGroup |
-|| DebugMarkerEnd || popDebugGroup |
+|Command| DebugMarkerInsert | PIXSetMarker | insertDebugSignpost |
+|| DebugMarkerBegin | PIXBeginEvent | pushDebugGroup |
+|| DebugMarkerEnd | PIXEndEvent | popDebugGroup |
