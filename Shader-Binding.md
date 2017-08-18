@@ -41,3 +41,9 @@
 |Uniform Texel Buffer|A descriptor type that represents a buffer view, and supports unfiltered, formatted, read-only access in a shader.|
 |**Storage Buffer**|A descriptor type that represents a buffer, and supports reads, writes, and atomics in a shader.|
 |Storage Texel Buffer|A descriptor type that represents a buffer view, and supports unfiltered, formatted reads, writes, and atomics in a shader.|
+
+|D3D12|Vulkan|
+|:--:|:--:|
+|RootSignature|PipelineLayout|
+|D3DX12_GPU_DESCRIPTOR_HANDLE|DescriptorSet|
+|D3DX12_ROOT_PARAMETER1&D3DX12_DESCRIPTOR_RANGE1|DescriptorSetLayout|
